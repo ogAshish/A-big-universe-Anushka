@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffe4ef">
+<title>A Little Universe for Anushka ♡</title>
+<style>
+:root{--pink:#f7a9c4;--deep:#b94d78;--ink:#63384b;--cream:#fff8fb;--line:#f5c9d9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(160deg,#fff7fb,#ffe7f0 55%,#fff9fc);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(920px,92%);margin:auto}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:44px 18px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"✿";position:absolute;color:#f4b5cc;font-size:clamp(90px,18vw,190px);opacity:.35}
+.hero:before{top:4%;left:5%;transform:rotate(-20deg)}.hero:after{right:4%;bottom:4%;transform:rotate(18deg)}
+.hero-inner{position:relative;z-index:1;max-width:650px}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font:12px Arial,sans-serif;color:#b56a88}
+h1{font-size:clamp(42px,9vw,76px);line-height:1.02;margin:18px 0;color:#a94370;font-weight:normal}
+.subtitle{font-size:clamp(17px,4vw,21px);line-height:1.7;max-width:540px;margin:0 auto 26px}
+.btn{border:0;border-radius:999px;padding:14px 23px;background:#c85f8b;color:white;box-shadow:0 8px 20px #c85f8b30;transition:.2s}
+.btn:hover{transform:translateY(-2px);background:#b94d78}
+.btn.secondary{background:#fff;color:#a94370;border:1px solid var(--line);box-shadow:none}
+main{padding:12px 0 70px}
+section{padding:58px 0;scroll-margin-top:18px}
+.section-card{background:#ffffffc9;border:1px solid #f7d5e1;border-radius:26px;padding:clamp(22px,5vw,42px);box-shadow:0 14px 38px #a9437010}
+.kicker{text-align:center;color:#bd6d8c;font:12px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+h2{text-align:center;font-size:clamp(30px,6vw,44px);font-weight:normal;color:#a94370;margin:10px 0 22px}
+p{font-size:17px;line-height:1.8}
+.center{text-align:center}
+.letter{max-width:650px;margin:auto}
+.signature{font-style:italic;text-align:right;color:#a94370;font-size:20px;margin-top:26px}
+.reasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:25px}
+.reason{background:#fff5f9;border:1px solid #f8d8e4;border-radius:17px;padding:17px;font-size:16px;line-height:1.5}
+.reason span{display:block;font-size:22px;margin-bottom:7px}
+.memory-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
+.memory{min-height:145px;border:1px dashed #e7a9c1;border-radius:18px;background:linear-gradient(145deg,#fff4f8,#ffe4ef);display:grid;place-items:center;text-align:center;padding:18px}
+.memory strong{display:block;color:#a94370;margin-bottom:8px}
+.memory small{font:13px Arial,sans-serif;color:#9a6a7e}
+.promise{font-size:20px;line-height:1.9;text-align:center;max-width:650px;margin:auto}
+.secret{display:none;margin:24px auto 0;max-width:590px;padding:22px;border-radius:20px;background:#fff1f7;border:1px solid #f3c6d8;text-align:center;animation:pop .4s ease}
+.secret.show{display:block}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.nav{position:sticky;top:0;z-index:5;background:#fff8fbeF;backdrop-filter:blur(12px);border-bottom:1px solid #f7d5e1}
+.nav-inner{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:10px}
+.nav a{color:#a94370;text-decoration:none;font:12px Arial,sans-serif;padding:8px 10px;border-radius:20px}
+.nav a:hover{background:#ffe4ef}
+footer{text-align:center;padding:35px 15px 55px;color:#a76b83}
+.heart{display:inline-block;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{transform:scale(1.22)}}
+ .memory img{width:100%;max-height:240px;object-fit:cover;border-radius:13px;margin-bottom:10px}
+.photo-picker{display:block;width:100%;max-width:220px;margin:12px auto 0;font:12px Arial,sans-serif;color:#8d526c}
+@media(max-width:520px){.memory-grid{grid-template-columns:1fr}.nav a{padding:7px 8px}.hero{min-height:92svh}}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+ <div class="hero-inner">
+  <div class="eyebrow">A tiny corner of the internet, made for you</div>
+  <h1>For Anushka<br><span class="heart">♡</span></h1>
+  <p class="subtitle">A little reminder that even when miles are between us, you still make ordinary days feel special.</p>
+  <button class="btn" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Open your surprise 💌</button>
+ </div>
+</header>
+<nav class="nav"><div class="nav-inner">
+ <a href="#letter">A letter</a><a href="#reasons">20 reasons</a><a href="#memories">Memories</a><a href="#promise">A promise</a><a href="#secret">Secret note</a>
+</div></nav>
+<main class="wrap">
+<section id="letter"><div class="section-card">
+ <div class="kicker">01 · A letter from Ashish</div><h2>Dear Anushka,</h2>
+ <div class="letter">
+  <p>Some people make life brighter without even trying. For me, that person is you. Your little messages, your random stories, your laugh, and even our silly conversations have become some of my favourite parts of the day.</p>
+  <p>Long distance means I cannot always be there for the little moments, but it never makes those moments matter less. I hope you always feel appreciated, respected, and cared for. You deserve kindness on your best days and patience on your difficult ones.</p>
+  <p>This tiny website cannot fit everything I want to say, but it can carry one simple message: <strong>you are very special to me, Anushka.</strong> Thank you for being you. 🌷</p>
+  <div class="signature">With lots of care,<br>Ashish ♡</div>
+ </div>
+</div></section>
+<section id="reasons"><div class="section-card">
+ <div class="kicker">02 · The little things</div><h2>20 reasons you're my favourite</h2>
+ <p class="center">Not a ranking. Just twenty reminders, because one reason could never be enough.</p>
+ <div class="reasons" id="reasonList"></div>
+</div></section>
+<section id="memories"><div class="section-card">
+ <div class="kicker">03 · Our little moments</div><h2>Memories worth keeping</h2>
+ <p class="center">These spaces are ready for your own photos or favourite memories. Replace the prompts with moments only the two of you know.</p>
+ <div class="memory-grid">
+  <div class="memory photo-slot"><div><strong>That one conversation 💬</strong><small>Choose a screenshot or memory photo.</small><input class="photo-picker" type="file" accept="image/*" aria-label="Choose first memory photo"></div></div>
+  <div class="memory photo-slot"><div><strong>Your favourite picture 📸</strong><small>Choose a photo you both love.</small><input class="photo-picker" type="file" accept="image/*" aria-label="Choose second memory photo"></div></div>
+  <div class="memory photo-slot"><div><strong>A silly memory 😂</strong><small>Choose a funny memory photo.</small><input class="photo-picker" type="file" accept="image/*" aria-label="Choose third memory photo"></div></div>
+  <div class="memory photo-slot"><div><strong>A moment I replay 🌙</strong><small>Choose another special photo.</small><input class="photo-picker" type="file" accept="image/*" aria-label="Choose fourth memory photo"></div></div>
+ </div>
+ <p class="center" style="font-size:14px">After choosing your photos, tap below to save a new copy with the pictures included.</p>
+ <div class="center"><button class="btn" id="savePhotosBtn" onclick="downloadWithPhotos()">Save website with my photos 💗</button></div>
+</div></section>
+<section id="promise"><div class="section-card">
+ <div class="kicker">04 · One promise</div><h2>Even from far away…</h2>
+ <p class="promise">I promise to keep choosing honesty, patience, respect, and effort. I will celebrate your wins, listen when you need to talk, and remember that we're on the same team. We don't have to make every day perfect; we just have to keep being kind to each other. ♡</p>
+</div></section>
+<section id="secret"><div class="section-card center">
+ <div class="kicker">05 · A little secret</div><h2>One last thing…</h2>
+ <p>There's a message hiding behind this button. Tap when you're ready. 👉👈</p>
+ <button class="btn" id="revealBtn" onclick="revealSecret()">Reveal my secret note ✨</button>
+ <div class="secret" id="secretNote">
+  <div style="font-size:34px">🌷💗🌷</div>
+  <p><strong>Anushka, if I could send one thing through the distance, it would be a reminder of how appreciated you are.</strong></p>
+  <p>Keep this little page for a day when you need a smile. Someone is cheering for you, thinking of you, and wishing you a lovely day.</p>
+  <p style="font-size:23px;color:#b94d78">You are my favourite notification. ♡</p>
+  <small>— Ashish</small>
+ </div>
+</div></section>
+</main>
+<footer>Made with care, a little blush, and lots of pink <span class="heart">♡</span><br><small>For Anushka, from Ashish</small></footer>
+<script>
+const reasons = [
+"Your smile can turn an ordinary moment into a lovely one.",
+"You make even random conversations feel special.",
+"I love how your own little world has its own magic.",
+"You remind me to notice the small happy things.",
+"Your messages are a sweet part of my day.",
+"You can make me laugh without even trying.",
+"I admire the person you are becoming.",
+"You deserve to feel celebrated, every day.",
+"I like hearing about the little details of your day.",
+"You make distance feel a little less big.",
+"Your thoughts and opinions matter to me.",
+"I love our silly inside jokes.",
+"You bring warmth to ordinary days.",
+"You are allowed to have quiet or difficult days too.",
+"I appreciate the trust we build together.",
+"You make simple moments memorable.",
+"I am proud of your efforts, big and small.",
+"You deserve kindness, patience, and respect.",
+"There is always something new to learn about you.",
+"Simply being you is already something special. 🌷"
+];
+document.getElementById('reasonList').innerHTML = reasons.map((r,i)=>`<div class="reason"><span>${["🌸","💗","🦋","✨","🌷"][i%5]}</span>${String(i+1).padStart(2,"0")}. ${r}</div>`).join("");
+function revealSecret(){
+ document.getElementById('secretNote').classList.add('show');
+ document.getElementById('revealBtn').textContent='Your secret note is open 💗';
+ document.getElementById('secretNote').scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+document.querySelectorAll('.photo-picker').forEach((picker)=>{
+ picker.addEventListener('change',()=>{
+  const file=picker.files && picker.files[0];
+  if(!file) return;
+  if(!file.type.startsWith('image/')) { alert('Please choose an image file.'); return; }
+  const reader=new FileReader();
+  reader.onload=()=>{
+   const slot=picker.closest('.photo-slot');
+   let img=slot.querySelector('img');
+   if(!img){img=document.createElement('img');slot.prepend(img);}
+   img.src=reader.result;
+   picker.dataset.image=reader.result;
+   picker.parentElement.querySelector('small').textContent=file.name;
+  };
+  reader.readAsDataURL(file);
+ });
+});
+function downloadWithPhotos(){
+ const copy=document.documentElement.cloneNode(true);
+ const originalPickers=[...document.querySelectorAll('.photo-picker')];
+ const clonedPickers=[...copy.querySelectorAll('.photo-picker')];
+ originalPickers.forEach((picker,i)=>{
+  const data=picker.dataset.image;
+  const slot=clonedPickers[i].closest('.photo-slot');
+  if(data){
+   const img=document.createElement('img');
+   img.src=data;
+   slot.prepend(img);
+  }
+  clonedPickers[i].remove();
+ });
+ const saveButton=copy.querySelector('#savePhotosBtn');
+ if(saveButton) saveButton.remove();
+ const doc='<!doctype html>\\n'+copy.outerHTML;
+ const blob=new Blob([doc],{type:'text/html;charset=utf-8'});
+ const url=URL.createObjectURL(blob);
+ const a=document.createElement('a');
+ a.href=url;a.download='Anushka_Surprise_With_Photos.html';
+ document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),1500);
+}
+
+</script>
+</body>
+</html>
